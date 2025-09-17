@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Clone Pintrest</title>
+    <style>
+        body {
+            width: 100%;
+        }
+
+        .main-cont {
+            width: 200px;
+            height: auto;
+        }
+
+        .LOVE {
+            width: 200px;
+            height: 300px;
+            background-image: url(image/hearth_beach.jpg);
+            background-size: cover;
+            border-radius: 10%;
+            border: 0.01px solid #fff;
+            /* border: 1px solid rgb(36, 12, 12); */
+            
+
+        }
+        .save-btn{
+            width: 100%;
+            height: auto;
+            display: flex;
+            margin-top: 20px ;
+            color: white;
+            justify-content: space-around;
+        }
+
+        .LOVE button {
+            width: 50px;
+            height: 25px;
+            background-color: red;
+            color: white;
+            border-radius: 20px;
+        }
+
+        .save-span img{
+           width: 15px;
+           height: auto;
+        }
+
+        .LOVE:hover {
+            background-color: rgba(0, 0, 0, 0.5);
+            background-blend-mode: overlay;
+        }
+
+        .heart {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .more:hover {
+            background-color: gray;
+            border-radius: 40%;
+            width: 15px;
+            height: 15px;
+
+        }
+
+        .more:hover .moretool {
+            transition: 5s;
+            display: block;
+            
+        }
+
+        .moretool {
+            border: 1px solid gray;
+            width: 100px;
+            height: 80px;
+            background-color: bisque;
+            display: none;
+            border-radius: 20%;
+            padding: 1px solid gray;
+            cursor: pointer;
+        }
+
+        .tool {
+            gap: 20;
+            margin-left: 10px;
+            margin-top: 7px;
+            padding: 2px solid gray;
+            height: 100%;
+            width: 80px;
+        }
+
+        .tool1:hover,
+        .tool2:hover,
+        .tool3:hover {
+            /* gap: 20; */
+            background-color: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-cont">
+        <div class="LOVE">
+            <div class="save-btn">
+            <div class="save-span"><span>LOVE HERTH...</span><img src="image/subway--right-up-corner-arrow.svg" alt="#"></div>
+            <button>Save</button>
+            </div>
+        </div>
+        <div class="heart"><b>Love Herth</b>
+            <div class="more"> <img src="image/lsicon--more-filled.svg">
+                <div class="moretool">
+                    <div class="tool">
+                        <div class="tool1">Look</div>
+                        <div class="tool2">Observe</div>
+                        <div class="tool3">Check</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

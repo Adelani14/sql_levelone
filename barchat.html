@@ -1,0 +1,67 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Only Animated Bar Chart</title>
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: #f9fafb;
+      font-family: Arial, sans-serif;
+    }
+
+    .chart {
+      display: flex;
+      align-items: flex-end;
+      gap: 20px;
+      height: 300px;
+      width: 500px;
+      border-left: 2px solid #ccc;
+      border-bottom: 2px solid #ccc;
+      padding: 10px;
+    }
+
+    .bar {
+      flex: 1;
+      height: 0;
+      border-radius: 4px 4px 0 0;
+      animation: grow 1.5s ease forwards;
+    }
+
+    .b1 { background: #1e40af; animation-delay: 0.2s; }
+    .b2 { background: #2563eb; animation-delay: 0.4s; }
+    .b3 { background: #38bdf8; animation-delay: 0.6s; }
+    .b4 { background: #0284c7; animation-delay: 0.8s; }
+    .b5 { background: #a7f3d0; animation-delay: 1s; }
+
+    /* Target heights using CSS custom property */
+    .b1 { --target: 100%; }
+    .b2 { --target: 80%; }
+    .b3 { --target: 65%; }
+    .b4 { --target: 55%; }
+    .b5 { --target: 45%; }
+
+    @keyframes grow {
+      from { height: 0; }
+      to { height: var(--target); }
+    }
+  </style>
+</head>
+<body>
+  <div class="chart">
+    <div class="bar b1"></div>
+    <div class="bar b2"></div>
+    <div class="bar b3"></div>
+    <div class="bar b4"></div>
+    <div class="bar b5"></div>
+  </div>
+</body>
+</html>
+
+</body>
+</html>

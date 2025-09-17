@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Animination</title>
+    <style>
+        .square {
+            width: 200px;
+            height: 200px;
+            background-color: black;
+            border-radius: 50%;
+            /* transform: translate(50px,50px); */
+            /* transform: translatex(30px); */
+            /* transform: translatey(30px); */
+            /* transform: rotate(150deg); */
+            /* transform: rotatex(190deg);  */
+            /* transform: rotatey(190deg);  */
+            /* transform: scale(0.7);  */
+            /* transform: scalex(0.7);  */
+            /* transform: scaley(0.7);  */
+            /* transform: skew(170deg); */
+            /* transform: scale(0.5);  */
+            /* animation: rotate 0.1s infinite; */
+        }
+
+
+
+
+        .circle {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            border-radius: 50%;
+            margin-top: 30px;
+            /* transform: scale(0.5);  */
+            animation: zoom 3s ease-in infinite;
+        }
+
+        .run {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background-color: green;
+            margin-top: 30px;
+            /* transform: scale(0.5);  */
+            animation: run 3s infinite;
+        }
+
+
+        @keyframes zoom {
+            to {
+                transform: scale(1.2);
+                background-color: indigo;
+            }
+        }
+
+        @keyframes run {
+            to {
+                transform: translateX(60vw);
+                background-color: indigo;
+                border-radius: 50%;
+            }
+        }
+
+        @keyframes rotate {
+            to {
+                transform: rotate(180deg);
+                border-radius: 50%;
+            }
+
+        }
+
+        .moon {
+            width: 300px;
+            margin-left: 20px;
+            height: 300px;
+            position: relative;
+            background-color: black;
+            /* border: 5px solid blue; */
+            /* border: 10px solid blue; */
+            border-radius: 50%;
+            margin-top: 30px;
+            /* transform: scale(0.5);  */
+            animation: moon 5s linear infinite;
+
+        }
+
+        span {
+            width: 200px;
+            height: 200px;
+            background: url(image/car.jpg);
+            border-radius: 50%;
+            position: absolute;
+            top: 80px;
+            right: 235px;
+            /* margin-top: 30px; */
+            /* transform: scale(0.5);  */
+            /* animation: zoom 3s ease-in infinite; */
+        }
+
+        @keyframes moon {
+            to {
+                /* border-top: 10px solid blue; */
+                transform: rotate(360deg);
+            }
+
+        }
+
+        button {
+            width: 55px;
+            height: 30px;
+            background-color: bisque;
+        }
+
+        /* button:hover {} */
+
+
+
+
+
+        .main-cont {
+            width: 100%;
+            max-width: 90%;
+            height: 500px;
+            
+            border-left: 2px solid brown;
+            border-bottom: 2px solid brown;
+            /* border: 0.1px  solid white; */
+            
+        }
+        .main-cont section{
+            width: 100%;
+            height: 98%;
+            display: flex;
+            border: 0.1px solid white;
+            gap: 1px;
+            /* margin-left: 30px; */
+            margin-left: 10px;
+            align-items: flex-end;
+        }
+
+
+        .red {
+            width: 250px;
+            height: 0px;
+            border-radius: 9px;
+            background-color: red;
+            /* transform: rotatey(360deg);     */
+            /* transform: scale(0.500); */
+            animation: up 2s ease forwards;
+        }
+
+        .blue {
+            width: 250px;
+            border-radius: 9px;
+            height: 0px;
+            background-color: blue;
+            animation: up 2s ease forwards;
+
+        }
+
+        .green {
+            width: 250px;
+            border-radius: 9px;
+            height: 0px;
+            background-color: green;
+            animation: up 2s ease forwards;
+        }
+
+        .yellow {
+            width: 250px;
+            border-radius: 9px;
+            height: 0px;
+            background-color: yellow;
+            animation: up 2s ease forwards ;
+        }
+
+        .b1:hover,
+        .b2:hover,
+        .b3:hover,
+        .b4:hover {
+            width: 260px;
+            transition: 0.3s;
+
+        }
+
+
+        /* Target heights using CSS custom property */
+        .b1 {
+            --target: 400px;
+            animation-delay: 0.1s;
+        }
+
+        .b2 {
+            --target: 200px;
+            animation-delay: 0.3s;
+        }
+
+        .b3 {
+            --target: 320px;
+            animation-delay: 0.6s;
+        }
+
+        .b4 {
+            --target: 100px;
+            animation-delay: 0.9s;
+        }
+
+        @keyframes up {
+            to {
+                height: var(--target)
+            }
+
+            from {
+                height: 0px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <img src="image/car_tire.jpg" class="square"> -->
+    <!-- 
+    <div class="circle"></div>
+    <img src="image/car.jpg" class="run"> -->
+
+    <!-- <div class="moon"> </div><span></span> -->
+    <!-- <button>more</button> -->
+
+    <div class="main-cont">
+        <section>
+            <div class="red b1"></div>
+            <div class="blue b2"></div>
+            <div class="green b3"></div>
+            <div class="yellow b4"></div>
+        </section>
+    </div>
+</body>
+
+</html>

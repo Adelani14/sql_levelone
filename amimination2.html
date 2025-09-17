@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body{
+            height: 100%;
+        }
+        
+        p{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        .text-cont{
+            display: flex;  
+            justify-self:center;
+            margin-top: 10%;
+            flex-direction: column;
+            text-align: center;
+            line-height: 5px;
+
+
+        }
+        .blue{
+        /* color: white; */
+        animation: bluechange 2s;
+        }
+        .green{
+        /* color: white; */
+        animation: greenchange 4s;
+        }
+        .yellow{
+        /* color: white; */
+        animation: yellowchange 6s;
+        }
+        .red{
+        /* color: white; */
+        animation: bluechange 8s;
+        }
+        .red,.blue,.yellow,.green{
+        color: white;
+        /* display: none; */
+        }
+         @keyframes bluechange {
+            to{
+                color: blue;
+            }
+            
+         }
+         @keyframes greenchange {
+            to{
+                color: green;
+            }
+            
+         }
+         @keyframes redchange {
+            to{
+                color: red;
+            }
+            
+         }
+         @keyframes yellowchange {
+            to{
+                color: yellow;
+            }
+            
+         }
+    </style>
+</head>
+<body>
+    <div class="text-cont">
+        <p>Get your Next</p>
+        <p class="blue">Home doctor idea</p>
+        <p class="red">Get your dinner</p>
+        <p class="yellow">home adderess</p>
+        <p class="green">Green thumb idea</p>
+    </div>
+</body>
+</html>
